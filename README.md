@@ -35,7 +35,7 @@ No sign-up needed.
 <!-- Add your frontend, backend and AI model here -->
 
 ## Team: Binary Belles
-- Aditi Kiran Jori: Frontend and UI
+- Aditi Kiran Jori:Frontend and UI
 - Vaishnavi Dhonnar: Backend and AI
 
 Bharti Vidyapeeth College of Engineering for Women, Katraj, Pune. AIML, First Year.
